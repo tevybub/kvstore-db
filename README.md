@@ -166,9 +166,8 @@ What we did, step by step:
    key-value store, the unit tests, the lint setup and the CI workflow.
 4. It ran the unit tests, the lint check and a trial Gradebot run, which passed
    every functional test.
-5. I asked how long writing it myself would take and whether ASP.NET could be
-   used. It explained that ASP.NET is for web servers and that this assignment
-   needs a console app that reads STDIN.
-6. I asked it to explain the design in the README, which produced the "Design
+5. I asked whether ASP.NET could be used. It explained that ASP.NET is for web servers
+   and that this assignment needs a console app that reads STDIN.
+7. I asked it to explain the design in the README, which produced the "Design
    ideas, explained" section.
-7. I gave it the course AI policy and it wrote this statement.
+8. I gave it the course AI policy and it wrote this statement.
