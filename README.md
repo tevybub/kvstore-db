@@ -158,7 +158,7 @@ the flow of the program.
 
 What we did, step by step:
 
-1. I gave Claude Code the assignment description and asked it to build the
+1. I gave Claude Code the assignment description and asked it to help me build the
    project, asking me for any information it needed.
 2. I chose C# / .NET, let it install Git and the GitHub CLI, and gave it the
    Gradebot release for my course, my EUID and my GitHub username.
