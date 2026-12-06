@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/KvStore/KvStore.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/KvStore.Tests/KvStore.Tests.csproj" />
+  </Folder>
+</Solution>

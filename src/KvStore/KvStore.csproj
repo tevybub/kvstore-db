@@ -1,0 +1,16 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <AssemblyName>kvstore</AssemblyName>
+    <RootNamespace>KvStore</RootNamespace>
+    <!-- Faster process startup matters: the blackbox tester restarts the program. -->
+    <InvariantGlobalization>true</InvariantGlobalization>
+    <TieredPGO>true</TieredPGO>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="KvStore.Tests" />
+  </ItemGroup>
+
+</Project>

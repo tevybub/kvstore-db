@@ -1,0 +1,35 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+    tags: ["*"]
+  pull_request:
+
+jobs:
+  lint:
+    name: Lint (dotnet format + analyzers)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: "11.0.x"
+      - name: Check formatting and code style
+        run: dotnet format KvStore.slnx --verify-no-changes --verbosity diagnostic
+      - name: Build with analyzers (warnings are errors)
+        run: dotnet build KvStore.slnx -c Release
+
+  test:
+    name: Test (${{ matrix.os }})
+    runs-on: ${{ matrix.os }}
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: "11.0.x"
+      - name: Unit tests
+        run: dotnet test KvStore.slnx -c Release
